@@ -1,0 +1,46 @@
+[
+  {
+    "CustomerID": "101",
+    "Age": "30",
+    "Job": "Technician",
+    "Marital": "Married",
+    "Education": "Secondary",
+    "Balance": "5000",
+    "HousingLoan": "Yes",
+    "PersonalLoan": "No",
+    "Contact": "8346346257"
+  },
+  {
+    "CustomerID": "102",
+    "Age": "45",
+    "Job": "Management",
+    "Marital": "Divorced",
+    "Education": "Tertiary",
+    "Balance": "12000",
+    "HousingLoan": "No",
+    "PersonalLoan": "Yes",
+    "Contact": "9146346257"
+  },
+  {
+    "CustomerID": "103",
+    "Age": "22",
+    "Job": "Student",
+    "Marital": "Single",
+    "Education": "Unknown",
+    "Balance": "1500",
+    "HousingLoan": "No",
+    "PersonalLoan": "No",
+    "Contact": "7625791463"
+  },
+  {
+    "CustomerID": "104",
+    "Age": "55",
+    "Job": "Retired",
+    "Marital": "Married",
+    "Education": "Primary",
+    "Balance": "8500",
+    "HousingLoan": "No",
+    "PersonalLoan": "Yes",
+    "Contact": "8314634625"
+  }
+]

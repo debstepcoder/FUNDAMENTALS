@@ -1,0 +1,5 @@
+CustomerID,Age,Job,Marital,Education,Balance,HousingLoan,PersonalLoan,Contact
+101,30,Technician,Married,Secondary,5000,Yes,No,8346346257
+102,45,Management,Divorced,Tertiary,12000,No,Yes,9146346257
+103,22,Student,Single,Unknown,1500,No,No,7625791463
+104,55,Retired,Married,Primary,8500,No,Yes,8314634625
